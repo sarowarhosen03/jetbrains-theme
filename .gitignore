@@ -3,3 +3,5 @@
 .qodana
 build
 src/main/resources/themes
+config.bat
+node_modules
